@@ -1,6 +1,6 @@
-# Minute [29/01/2026]
+# Minute [01/29/2026]
 
-**Prototype:** 1 | **Duration:** [19:00 - 20:40] 
+**Prototype:** 1 | **Duration:** [19:00 - 20:45] 
 
 ## Attendance
 
@@ -16,13 +16,13 @@ Rafael Álvarez Iglesias, Marcos Losada García, Marcos Rodríguez Fernández
 
 ## Topics discussed
 
-### 1. [Topic]
-- **Decision:** [What was decided]
-- **Rationale:** [Why]
+### 1. Branch Strategy
+- **Decision:** Trunk-based development (TBD)
+- **Rationale:** Promotes better team collaboration and reduces technical debt by avoiding long-lived feature branches
 
-### 2. [Topic]
-- **Decision:** [What was decided]
-- **Rationale:** [Why]
+### 2. Project Management Methodology
+- **Decision:** Use Kanban for task management
+- **Rationale:** Provides flexibility and continuous workflow without sprint constraints
 
 ## Next meeting
 **Date:** [02/03]
