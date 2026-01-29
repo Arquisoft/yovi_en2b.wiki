@@ -1,6 +1,6 @@
 # Minute [29/01/2026]
 
-**Prototype:** 1 | **Duration:** [19:00 - 20:30] 
+**Prototype:** 1 | **Duration:** [19:00 - 20:40] 
 
 ## Attendance
 
