@@ -1,10 +1,12 @@
-# Minute [01/29/2026]
+# Minute: 01/29/2026
 
-**Prototype:** 1 | **Duration:** [19:00 - 20:45] 
+**Duration:** 19:00 - 20:45
 
 ## Attendance
 
-Rafael Álvarez Iglesias, Marcos Losada García, Marcos Rodríguez Fernández
+- Rafael Álvarez Iglesias | [@UO294786](https://github.com/UO294786)
+- Marcos Losada García | [@losadgm](https://github.com/losadgm)
+- Marcos Rodríguez Fernández | [@Cuitoss](https://github.com/Cuitoss)
 
 ## Open Issues
 
@@ -25,5 +27,5 @@ Rafael Álvarez Iglesias, Marcos Losada García, Marcos Rodríguez Fernández
 - **Rationale:** Provides flexibility and continuous workflow without sprint constraints
 
 ## Next meeting
-**Date:** [02/03]
+**Date:** 02/03/2026
 
