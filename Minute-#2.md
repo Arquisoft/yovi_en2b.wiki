@@ -7,14 +7,14 @@
 - Rafael Álvarez Iglesias | [@UO294786](https://github.com/UO294786)
 - Marcos Losada García | [@losadgm](https://github.com/losadgm)
 - Marcos Rodríguez Fernández | [@Cuitoss](https://github.com/Cuitoss)
-- Sergio Fernández
+- Sergio Fernández-Miranda Longo – GitHub: [@clubserg](https://github.com/clubserg)
 
 ## Open Issues
 No new issues.
 
 ## Action items
-- [x] Isssue #1
-- [x] Issue #2
+- [x] [#1](/Arquisoft/yovi_en2b/issues/1)** - Description: README Update | Owner: [@losadgm](https://github.com/losadgm)
+- [x] [#2](/Arquisoft/yovi_en2b/issues/2)** - Description: Branch protection rules configuration | Owner: [@UO294786](https://github.com/UO294786)
 
 ## Topics discussed
 ### 1. Documentation deployment
