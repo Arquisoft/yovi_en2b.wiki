@@ -13,8 +13,8 @@
 No new issues.
 
 ## Action items
-- [x] [#1](/Arquisoft/yovi_en2b/issues/1)** - Description: README Update | Owner: [@losadgm](https://github.com/losadgm)
-- [x] [#2](/Arquisoft/yovi_en2b/issues/2)** - Description: Branch protection rules configuration | Owner: [@UO294786](https://github.com/UO294786)
+- [x] **[#1](/Arquisoft/yovi_en2b/issues/1)** - Description: README Update | Owner: [@losadgm](https://github.com/losadgm)
+- [x] **[#2](/Arquisoft/yovi_en2b/issues/2)** - Description: Branch protection rules configuration | Owner: [@UO294786](https://github.com/UO294786)
 
 ## Topics discussed
 ### 1. Documentation deployment
