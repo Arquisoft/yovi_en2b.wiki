@@ -1,6 +1,6 @@
 # Minute: 02/05/2026
 
-**Duration:** 18:30 - 19:45
+**Duration:** 18:30 - 19:45 | Sribe: [@clubserg](https://github.com/clubserg)
 
 ## Attendance
 
@@ -22,7 +22,8 @@
 
 ### 2. Backend architecture
 - **Discussion:**  Evaluation of backend technologies  
-- **Decision:** Use of a REST API between service and webapp backend to be implemented using Node.js (no framework decided yet)
+- **Decision:** Use of a REST API between service and webapp backend to be implemented using Node.js.
+Framework decision moved to parking lot
 
 ### 3. Frontend technology
 - **Discussion:** Evaluation of frontend technologies
