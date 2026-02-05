@@ -1,6 +1,6 @@
 # Minute: 02/05/2026
 
-**Duration:** 18:30 - 19:45 | Sribe: [@clubserg](https://github.com/clubserg)
+**Duration:** 18:30 - 19:45 | Scribe: [@clubserg](https://github.com/clubserg)
 
 ## Attendance
 
