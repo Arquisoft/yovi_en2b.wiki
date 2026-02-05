@@ -35,8 +35,8 @@ Framework decision moved to parking lot
 - **Action:** Investigate GitHub Actions as CI/CD solution
 
 ### 5. Database architecture
-- **Discussion:** Database design moved to parking lot for further analysis
-- **Decision pending:** Choose between MongoDB (document db) or MariaDB (relational db)
+- **Discussion:** Choose between  a No-SQL document DB or an SQL relational DB
+- **Decision pending:** Database architecture moved to parking lot for further analysis
 
 ## Next meeting
 **Date:** 02/10/2026
