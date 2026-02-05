@@ -18,6 +18,7 @@
 - [x] **[#5](/Arquisoft/yovi_en2b/issues/5)** - Integrate D2 diagrams with asciidoc | Owner: [@losadgm](https://github.com/losadgm)
 
 ### 1. Documentation distribution
+- **Discussion:** Distribution of sections in arc42 documentation
 - **Decision:** Final distribution: Sergio – (1–3), Marcos Rodríguez – (4–5), Rafa – (6–7), Losada – (8–10 & 11–12)
 
 ### 2. Backend architecture
