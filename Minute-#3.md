@@ -10,7 +10,7 @@
 - Sergio Fernández-Miranda Longo – GitHub: [@clubserg](https://github.com/clubserg)
 
 ## Open Issues 
-- **[#5](/Arquisoft/yovi_en2b/issues/5)** - Description: Documentation update | Owner: [@losadgm](https://github.com/losadgm) 
+- **[#5](/Arquisoft/yovi_en2b/issues/5)** - Description: Integrate D2 diagrams with asciidoc  | Owner: [@losadgm](https://github.com/losadgm) 
 - **[#6](/Arquisoft/yovi_en2b/issues/6)** - Description: StakeHolder identification | Owner: [@UO294786](https://github.com/UO294786) 
 - **[#7](/Arquisoft/yovi_en2b/issues/7)** - Description: Bot implementation | Owner: [@losadgm](https://github.com/losadgm) 
 - **[#9](/Arquisoft/yovi_en2b/issues/9)** - Description: Styling in wiki | Owner: [@UO294786](https://github.com/UO294786) 
