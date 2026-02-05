@@ -1,6 +1,6 @@
 # Minute: 01/29/2026
 
-**Duration:** 19:00 - 20:45
+**Duration:** 19:00 - 20:45 | Scribe: [@losadgm](https://github.com/losadgm)
 
 ## Attendance
 
