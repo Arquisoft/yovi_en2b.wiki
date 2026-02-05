@@ -1,6 +1,6 @@
 # Minute: 02/03/2026
 
-**Duration:** 12:15 - 13:00
+**Duration:** 12:15 - 13:00 | Scribe: [@UO294786](https://github.com/UO294786)
 
 ## Attendance
 
