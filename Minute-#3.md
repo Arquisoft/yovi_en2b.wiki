@@ -15,18 +15,18 @@
 - **[#7](/Arquisoft/yovi_en2b/issues/7)** - Description: Bot implementation | Owner: [@losadgm](https://github.com/losadgm) 
 - **[#9](/Arquisoft/yovi_en2b/issues/9)** - Description: Styling in wiki | Owner: [@UO294786](https://github.com/UO294786) 
 ## Action items 
-- [x] **[#5](/Arquisoft/yovi_en2b/issues/1)** - Description: Integrate 2 new diagrams | Owner: [@losadgm](https://github.com/losadgm)
+- [x] **[#5](/Arquisoft/yovi_en2b/issues/1)** - Description: Integrate D2 diagrams with asciidoc | Owner: [@losadgm](https://github.com/losadgm)
 
 ### 1. Documentation distribution
-- **Decision:** Final distribution: Sergio – A, Marcos Rodríguez – B, Rafa – C, Losada – D
+- **Decision:** Final distribution: Sergio – (1–3), Marcos Rodríguez – (4–5), Rafa – (6–7), Losada – (8–10 & 11–12)
 
 ### 2. Backend architecture
-- **Discussion:** Use of a REST API as the communication layer between frontend and backend
-- **Decision:** Backend to be implemented using Node.js
+- **Discussion:**  Evaluation of backend technologies  
+- **Decision:** Use of a REST API between service and webapp backend to be implemented using Node.js (no framework decided yet)
 
 ### 3. Frontend technology
 - **Discussion:** Evaluation of frontend technologies
-- **Decision:** TypeScript for frontend development using TSX components
+- **Decision:** TypeScript for frontend development using React + Vite
 
 ### 4. CI/CD
 - **Discussion:** Need for automated integration and deployment
@@ -34,7 +34,7 @@
 
 ### 5. Database architecture
 - **Discussion:** Database design moved to parking lot for further analysis
-- **Decision pending:** Choose between MongoDB or MariaDB
+- **Decision pending:** Choose between MongoDB (document db) or MariaDB (relational db)
 
 ## Next meeting
 **Date:** 02/10/2026
