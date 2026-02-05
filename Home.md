@@ -1,5 +1,5 @@
 # Game Y game project
-This wiki contains all a registry with all the Minutes of each meeting celebrated throughout the duration of the projects. 
+This wiki contains a registry with all the Minutes of each meeting celebrated throughout the duration of the projects. 
 
 ## Down below all the Minutes are listed for easy access
 - [Minute #1](https://github.com/Arquisoft/yovi_en2b/wiki/Minute-%231)
