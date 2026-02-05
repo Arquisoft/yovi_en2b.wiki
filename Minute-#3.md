@@ -15,7 +15,7 @@
 - **[#7](/Arquisoft/yovi_en2b/issues/7)** - Description: Bot implementation | Owner: [@losadgm](https://github.com/losadgm) 
 - **[#9](/Arquisoft/yovi_en2b/issues/9)** - Description: Styling in wiki | Owner: [@UO294786](https://github.com/UO294786) 
 ## Action items 
-- [x] **[#5](/Arquisoft/yovi_en2b/issues/1)** - Description: Integrate D2 diagrams with asciidoc | Owner: [@losadgm](https://github.com/losadgm)
+- [x] **[#5](/Arquisoft/yovi_en2b/issues/1)** - Integrate D2 diagrams with asciidoc | Owner: [@losadgm](https://github.com/losadgm)
 
 ### 1. Documentation distribution
 - **Decision:** Final distribution: Sergio – (1–3), Marcos Rodríguez – (4–5), Rafa – (6–7), Losada – (8–10 & 11–12)
