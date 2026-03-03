@@ -8,8 +8,9 @@ Duration: 11:00 - 12:50 | Scribe: @Cuitoss
 - Marcos Rodríguez Fernández | @Cuitoss
 - Sergio Fernández-Miranda Longo | @clubserg
 
-## 1. Discussing and understanding the game API.
-## 2. Asking doubts to the teacher.
+## Topics Reviewed
+ 1. Discussing and understanding the game API.
+ 2. Asking doubts to the teacher.
  
 
 ## Next meeting
