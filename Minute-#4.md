@@ -1,10 +1,10 @@
 # Minute: 02/10/2026
 
-**Duration:** 12:30 - 13:00 | Scribe: [@UO294786](https://github.com/UO294786)
+**Duration:** 12:30 - 13:00 | Scribe: [@XBotYT](https://github.com/XBotYT)
 
 ## Attendance
 
-- Rafael Álvarez Iglesias | [@UO294786](https://github.com/UO294786)
+- Rafael Álvarez Iglesias | [@XBotYT](https://github.com/XBotYT)
 - Marcos Losada García | [@losadgm](https://github.com/losadgm)
 - Marcos Rodríguez Fernández | [@Cuitoss](https://github.com/Cuitoss)
 - Sergio Fernández-Miranda Longo – GitHub: [@clubserg](https://github.com/clubserg)
