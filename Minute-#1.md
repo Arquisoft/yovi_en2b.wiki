@@ -4,7 +4,7 @@
 
 ## Attendance
 
-- Rafael Álvarez Iglesias | [@UO294786](https://github.com/UO294786)
+- Rafael Álvarez Iglesias | [@XBotYT](https://github.com/XBotYT)
 - Marcos Losada García | [@losadgm](https://github.com/losadgm)
 - Marcos Rodríguez Fernández | [@Cuitoss](https://github.com/Cuitoss)
 
