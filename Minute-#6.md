@@ -3,7 +3,7 @@
 Duration: 11:00 - 12:50 | Scribe: @clubserg
 
 ## Attendance
-- Rafael Álvarez Iglesias | @UO294786
+- Rafael Álvarez Iglesias | @XBotYT
 - Marcos Losada García | @losadgm
 - Marcos Rodríguez Fernández | @Cuitoss
 - Sergio Fernández-Miranda Longo | @clubserg
