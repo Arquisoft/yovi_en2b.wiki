@@ -20,7 +20,11 @@ The work distribution for each member was decided to be the following:
 * [ ] ...
 
 ### Marcos Rodríguez Fernández:
-* [ ] ...
+* [ ] Adapt game selection screen to the proposed one.
+* [ ] Implement ranking/statistics view.
+
+ 
+
 
 ### Sergio Fernández-Miranda Longo:
 * [ ] ...
