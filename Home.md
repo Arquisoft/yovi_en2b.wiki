@@ -11,3 +11,4 @@ This wiki contains a registry with all the Minutes of each meeting celebrated th
 - [Minute #7](https://github.com/Arquisoft/yovi_en2b/wiki/Minute-%237)
 - [Minute #8](https://github.com/Arquisoft/yovi_en2b/wiki/Minute-%238)
 - [Minute #9](https://github.com/Arquisoft/yovi_en2b/wiki/Minute-%239)
+- [Minute #10](https://github.com/Arquisoft/yovi_en2b/wiki/Minute-%240)
