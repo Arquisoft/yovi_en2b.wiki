@@ -15,10 +15,10 @@ All of them were opened as Tasks and some of them are already assigned.
 
 ## Solved Issues
 All issues mentioned in self reports:
-- [@losadgm](https://github.com/Arquisoft/yovi_en2b/issues/140) 
-- [@clusberg](https://github.com/Arquisoft/yovi_en2b/issues/139) 
-- [@XBotYT](https://github.com/Arquisoft/yovi_en2b/issues/131) 
-- [@Cuitoss](https://github.com/Arquisoft/yovi_en2b/issues/127) 
+- [@losadgm Self-report](https://github.com/Arquisoft/yovi_en2b/issues/140) 
+- [@clusberg Self-report](https://github.com/Arquisoft/yovi_en2b/issues/139) 
+- [@XBotYT Self-report](https://github.com/Arquisoft/yovi_en2b/issues/131) 
+- [@Cuitoss Self-report](https://github.com/Arquisoft/yovi_en2b/issues/127) 
 
 ## Pending Issues
 None
